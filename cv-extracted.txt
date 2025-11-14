@@ -1,0 +1,110 @@
+
+
+Ashokan Kuganathan+94- 76 195 6682
+Software Enginnering Undergraduate#ashokankuganathan@gmail.com
+Full-Stack Web Developer§GitHub Profile
+Malabe, ColomboïLinkedIn Profile
+Education
+•
+Sri Lanka Institute Of Information Technology- SLIIT2022-Present
+BSc (Hons) in Information Technology Specializing in Software Engineering
+–CGPA: 3.03
+•
+J / Hartley college2012-2020
+Board of Secondary Education, Jaffna
+Experience
+•
+ClevonexDec 2024 – Present
+Software Engineering InternJaffna
+E-commerce Projects
+•
+Clothing Store E-commerce Web Application2025
+fully functional web application for clothing store
+–Tools Technologies: React, Node.js, Express, MongoDB, JWT, Axios, Tailwind CSS, jsPDF, SweetAlert2, Stripe,
+VS Code, Postman
+–Developed a full-stack e-commerce web application for a clothing store with distinct user and admin functionalities.
+The user interface supports product browsing, filtering, wishlist, ratings, and a secure checkout with Stripe and
+Cash on Delivery. Additional features include order history, tracking, coupon redemption, and profile management
+with JWT-based authentication. The admin panel enables CRUD operations for products, offers, and vouchers,
+along with order management, user control, and sales analytics.  Integrated PDF export for orders and real-
+time stock validation. Delivered a fully responsive UI using Tailwind CSS and ensured secure role-based access
+throughout the application.
+Personal Projects
+•
+Sinhala English translator application2024
+Text to text translator,image translator
+–Tools & technologies used: React, MongoDB, Express, Node.js, Post Man, Vs code,translator API, python,flask
+–developed a Sinhala-English translator application that features both text-to-text translation image translation.
+The text translation consist of CRUD operations.translator is powered by Microsoft’s Text Translator API.
+Additionally, I implemented a special image translation function using Python pipelining. This process involves
+preprocessing the image, extracting the text with the Tesseract library, translating the extracted text using
+Google Translator, and finally displaying the translated result.
+•
+Garbage disposal application(ECO-R)2024
+Web applicaion : Tools & technologies used: React, MongoDB, Express, Node.js, Post Man, Vs code
+–I have developed a recycled product management system with complete CRUD functionality for the administrative
+side. On the user side, I implemented a feature allowing customers to add recycled products to their cart. The
+system calculates the total amount for the products in the cart and directs the user to make an online payment.
+Upon successful payment, the customer is redirected to a form to request product delivery from the company
+administration. Once the delivery request is submitted, the company assigns a driver. The driver then uses the
+provided customer details to navigate to the customer’s location for delivery. The system also includes a full
+authentication and validation process for user login and registration.
+Mobile application : Tools & technologies used: JavaScript,Vs code, Firebase,Emulator
+–I developed the entire company side of a fully functional garbage disposal application, utilizing Firebase as the
+database.  This includes a complete authentication and validation system for the login and sign-in processes,
+along with location tracking for delivery drivers to efficiently find package locations. I also implemented CRUD
+operations to display the company’s products for sale, ensuring a seamless user experience and effective manage-
+ment of available services.
+
+•
+Opticals Management System2024
+Customer support system.
+–Tools & technologies used: React, MongoDB, Express, Node.js, Post Man, Vs code
+–I contributed to the customer support system for the Optical Management System, focusing on optimizing features
+that enhance customer interactions. I worked on the e-ticket system, where users can create tickets, and both
+users and administrators have the ability to read and delete them. The delete function activates once a ticket is
+resolved and viewed by the user. Additionally, I implemented the CRUD operations for the FAQ section, enabling
+administrators to create, update, and delete FAQs, while ensuring both users and administrators can read them,
+thus streamlining the support process.
+•
+Online Help Desk System2023
+Online Help Desk: E-ticket Booking CRUD operation.
+–Tools & technologies used: Java (JSP, Servlet), Eclipes IDE, Bootstrap, MYSQL Workbench, Apache Tomcat
+–Developed an "Online Help Desk System" to streamline customer support by enabling users to create E-tickets to
+solve their problems. Enhanced user experience through intuitive interface design and efficient backend processing.
+Technical Skills and Interests
+Languages: English(Full Professional Proficiency ), Tamil(Native Proficiency),Sinhala(Elementary Proficiency)
+Developer Tools: Visual Studio Code, GitHub, Postman, Firebase, Figma, Android Studio,Eclipse IDE
+Vertion Control: Git
+Frameworks: Angular, .Net, Express.js, React.js, Bootstrap,Tailwind CSS
+Cloud/Databases: MongoDB,Firebase,MySQL ,SQL plus,No SQL
+Soft Skills: Collaboration, Communication, Innovative, Creativity, Analysis, Communication skills, Team Work,
+Attention To Detail,Organizational, Responsiveness
+Extra - curricular activities: Chess, Badminton, Basketball, Football, Volleyballs
+Certificates
+–Getting Started with Git and GitHub -Coursera, 2024
+–OOPs in JAVA -Great Learning, 2024
+–Basics of Python -Uniathena Academy, 2024
+–Introduction to Database SQL -Great Learning, 2024
+–PHP for Beginners -Great Learning, 2024
+–Introduction to Javascript -Great Learning, 2024
+–Front-end Development -Great Learning, 2024
+–Basics of Machine Learning Algorithms -Uniathena Academy, 2024
+Memberships
+–Member of Board Prefects at College(2017-2020)
+–College Basketball Team Captain(2017-2020)
+–College Chess Team Member(2013-2014)
+–House Captain of College Sports Meet(2019)
+–College Volleyball Team Member(2019-2020)
+–College Throwball Team Member(2019-2020)
+Declaration
+As a reliable, self-motivated, well-organized, and open-minded individual, I am seeking an opportunity to
+enhance my experience and make positive contributions to your organization’s performance through a
+software engineering position.
+Yours Sincerely,
+Ashokan Kuganathan
+Referees
+–Ms.Poorna Panduwawala
+Assistant Lecturer at Department of IT - Faculty Of Computing, SLIIT
+∗BSc(Hons) in Computer Science(University of Kelaniya)
+∗SLIIT |Malabe Campus| Sri Lanka| Email: poorna.p@sliit.lk
